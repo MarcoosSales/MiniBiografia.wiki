@@ -1,9 +1,8 @@
 <html>
 <head>
 </head>
-
-	<body>
-	      <img width src="https://www.altoastral.com.br/wp-content/uploads/2016/08/Sir_Tim_Berners-Lee-750x500.jpg">
+<body>
+      <img width src="https://www.altoastral.com.br/wp-content/uploads/2016/08/Sir_Tim_Berners-Lee-750x500.jpg">
 		<p>Sir Timothy John Berners-Lee nasceu em Londres, em 8 de junho de 1955.</p>
 		<p>Em 1989, na época em que trabalhava no Laboratório Europeu de Física de Partículas (CERN), na Suíça, o físico Tim Berners-Lee propôs um projeto de hipertexto global, que viria a ser conhecido como a World Wide Web. A tecnologia permitia que as pessoas trabalhassem em conjunto, combinando seus conhecimentos em uma rede de documentos de hipertexto. Ele escreveu o código do primeiro servidor WWW e o primeiro editor de hipertexto para a plataforma NeXTStep. Esse trabalho foi disponibilizado dentro do CERN, em 1990, e na Internet em geral, em 1991.</p>
 		<p>Até 1993, Tim continuou a trabalhar no projeto da Web, coordenando o feedback dos usuários através da Internet. Suas especificações iniciais de HTTP e HTML foram refinadas e discutidas em círculos maiores como a disseminação da tecnologia web.</p>
@@ -11,7 +10,7 @@
 		<p>Em seguida, passou um ano e meio como consultor independente, incluindo uma temporada de seis meses (junho-dezembro de 1980) como engenheiro de software do CERN. Lá, ele escreveu para uso pessoal o Enquire, seu primeiro software para armazenamento de informações, que incluía o uso de associações aleatórias. Esse programa foi a base conceitual para o desenvolvimento futuro da World Wide Web.</p>
 		<p>De 1981 até 1984, Tim trabalhou na Image Computer Systems, na área de design técnico, incluindo firmware de controle em tempo real, gráficos e softwares de comunicações, e uma linguagem macro genérica. Em 1984, ele passou a trabalhar no CERN em sistemas distribuídos de tempo real para aquisição de dados científicos e controle do sistema.</p>
 		<p>Em 1994, Tim fundou a World Wide Web Consortium (W3C) no, então, Laboratório de Ciência da Computação (LCS) que se fundiu com o Laboratório de Inteligência Artificial, em 2003, para tornar-se o Laboratório de Ciência da Computação e Inteligência Artificial (CSAIL) no Instituto de Tecnologia de Massachusetts (MIT). Desde esse tempo, ele serviu como  diretor do World Wide Web Consortium, uma organização de padrões Web que desenvolve tecnologias interoperáveis ​​(especificações, diretrizes, software e ferramentas) para levar a Web ao seu potencial pleno. O W3C tem ramificações no MIT, no ERCIM na Europa, e na Universidade de Keio, no Japão, bem como escritórios ao redor do mundo.</p>
-	</body>
+</body>
 
 </html>
 
