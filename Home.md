@@ -1,7 +1,6 @@
 <html>
-
-	<head>
-        </head>
+<head>
+</head>
 
 	<body>
 	      <img width src="https://www.altoastral.com.br/wp-content/uploads/2016/08/Sir_Tim_Berners-Lee-750x500.jpg">
