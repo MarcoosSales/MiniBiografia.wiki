@@ -1,11 +1,10 @@
 <html>
 
 	<head>
-
-	</head>
+        </head>
 
 	<body>
-		<img width src="https://www.altoastral.com.br/wp-content/uploads/2016/08/Sir_Tim_Berners-Lee-750x500.jpg">
+	      <img width src="https://www.altoastral.com.br/wp-content/uploads/2016/08/Sir_Tim_Berners-Lee-750x500.jpg">
 		<p>Sir Timothy John Berners-Lee nasceu em Londres, em 8 de junho de 1955.</p>
 		<p>Em 1989, na época em que trabalhava no Laboratório Europeu de Física de Partículas (CERN), na Suíça, o físico Tim Berners-Lee propôs um projeto de hipertexto global, que viria a ser conhecido como a World Wide Web. A tecnologia permitia que as pessoas trabalhassem em conjunto, combinando seus conhecimentos em uma rede de documentos de hipertexto. Ele escreveu o código do primeiro servidor WWW e o primeiro editor de hipertexto para a plataforma NeXTStep. Esse trabalho foi disponibilizado dentro do CERN, em 1990, e na Internet em geral, em 1991.</p>
 		<p>Até 1993, Tim continuou a trabalhar no projeto da Web, coordenando o feedback dos usuários através da Internet. Suas especificações iniciais de HTTP e HTML foram refinadas e discutidas em círculos maiores como a disseminação da tecnologia web.</p>
