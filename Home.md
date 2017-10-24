@@ -13,7 +13,7 @@
 		<p>Em 1994, Tim fundou a World Wide Web Consortium (W3C) no, então, Laboratório de Ciência da Computação (LCS) que se fundiu com o Laboratório de Inteligência Artificial, em 2003, para tornar-se o Laboratório de Ciência da Computação e Inteligência Artificial (CSAIL) no Instituto de Tecnologia de Massachusetts (MIT). Desde esse tempo, ele serviu como  diretor do World Wide Web Consortium, uma organização de padrões Web que desenvolve tecnologias interoperáveis ​​(especificações, diretrizes, software e ferramentas) para levar a Web ao seu potencial pleno. O W3C tem ramificações no MIT, no ERCIM na Europa, e na Universidade de Keio, no Japão, bem como escritórios ao redor do mundo.</p>
 </body>
 <hr 100%>
-<h3>Referencias<h3>
-<a href=""><a>
+<h3>Referencias</h3>
+<a target="_blank" href="http://www.buscatematica.com/informatica/tim-berners-lee.htm">Guia Geografico<a>
 
 </html>
